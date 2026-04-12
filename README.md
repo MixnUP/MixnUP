@@ -1,4 +1,4 @@
-### Hey, I'm Adriane 👋 [cite: 1]
+### Hey, I'm Adriane 👋
 
 Product and Software Engineer with a Computer Engineering background, specialized in building scalable web and mobile ecosystems with a focus on user-centric design and technical efficiency. I am an expert in standardizing product handoffs, developing modular software architectures, and implementing AI-assisted features to solve complex business problems.
 
