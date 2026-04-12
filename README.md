@@ -57,7 +57,7 @@ Figma Plugin API • Git/GitHub • Vercel • Expo Router
 ### GitHub Stats
 
 <p align="center">
-  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=MixnUP&theme=github-dark](https://github-readme-streak-stats.herokuapp.com/?user=MixnUP&theme=github-dark)" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MixnUP&theme=github-dark" />
 </p>
 
 ---
