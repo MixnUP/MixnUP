@@ -1,60 +1,71 @@
+### Hey, I'm Adriane 👋 [cite: 1]
 
-### Hey, I'm Adriane 👋
-
-Full-Stack Developer with a Computer Engineering background, focused on building scalable web, mobile, embedded, and IoT-driven systems. Experienced in modern frontend frameworks, backend/cloud architectures, and hardware-integrated applications, with practical exposure to AI-assisted solutions and academic research projects.
+Product and Software Engineer with a Computer Engineering background, specialized in building scalable web and mobile ecosystems with a focus on user-centric design and technical efficiency. I am an expert in standardizing product handoffs, developing modular software architectures, and implementing AI-assisted features to solve complex business problems.
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-* 💻 Build **end-to-end systems** across web, mobile, embedded, and IoT
-* ⚡ Develop scalable apps using **React, Node.js, Firebase, Cloudflare**
-* 🔬 Hands-on with **IoT systems, embedded hardware, and AI-assisted solutions**
-* 📚 Strong foundation in **system design, UI/UX, and technical documentation**
+* I lead end-to-end technical development for consumer-facing platforms and build core software infrastructure prioritizing high-performance scalability.
+* I develop scalable applications using React, Next.js, TypeScript, Firebase, and Cloudflare.
+* I spearhead UI/UX implementation from high-fidelity wireframes to functional frontends, ensuring seamless user workflows.
+* I implement AI-powered web and mobile applications utilizing Cloudflare AI to optimize business processes.
+* I have expertise in product strategy, digital transformation, feature prioritization, and the R.E.D. Marketing Framework.
 
 ---
 
 ### 🔧 Tech Stack
 
 **Languages**
-
 ```ts
-Java • Python • JavaScript / TypeScript • C / C++
+TypeScript • JavaScript • Python
 ```
 
 **Frontend & Mobile**
-
 ```ts
-React • React Native • TailwindCSS • shadcn/ui • NativeWind
+React • Next.js • Tailwind CSS • shadcn/ui
 ```
 
 **Backend & Cloud**
-
 ```ts
-Node.js • Express
-Firebase (Auth, Firestore, RTDB, Storage, Functions)
-Cloudflare Workers • AI APIs • Cron
+Node.js • Express • Firebase (Firestore, Auth, RTDB, Storage, Functions) • Cloudflare Workers
 ```
 
-**Embedded & IoT**
-
+**Data, AI & Design**
 ```ts
-Arduino • ESP32 • Raspberry Pi
+Cloudflare AI APIs • Python Data Stack (NumPy, Pandas)
+Figma • Adobe Creative Suite • UI/UX Prototyping
+```
+
+**Tooling**
+```ts
+Figma Plugin API • Git/GitHub • Vercel • Expo Router
 ```
 
 ---
 
-### 📈 GitHub Stats
+### Featured Projects & Experience
+
+* **OrdLabs:** Product & Software Engineer building real-time event management and meal-kit ordering systems.
+* **BrandSheet:** Engineered a brand asset management platform with Next.js and Firebase that automates transitions from Figma designs to live client URLs via a custom Figma Plugin.
+* **Nyxon Platform:** Architected a commission-based marketplace to connect vetted technical teams with project leads.
+* **Internum AI:** Developed a scalable mock interview platform featuring real-time AI questioning and performance summarization.
+* **OpenChat:** Built a direct marketplace chat directory utilizing a "Conversation Credit" system to connect high-intent users.
+
+---
+
+### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MixnUP&theme=github-dark" />
+  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=MixnUP&theme=github-dark](https://github-readme-streak-stats.herokuapp.com/?user=MixnUP&theme=github-dark)" />
 </p>
 
 ---
 
-### 🧭 Connect with Me
+### Connect with Me
 
-[Portfolio](https://nyxon.dev) •
-[LinkedIn](https://www.linkedin.com/in/adriane-loquinte-57087a264) •
+📍 Based in Cagayan de Oro City, PH
+
+[Portfolio](https://nyxon.dev) • 
+[GitHub](https://github.com/MixnUP) • 
 [Email](mailto:adriane.loquinte@gmail.com)
-
