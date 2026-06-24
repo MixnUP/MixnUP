@@ -1,56 +1,61 @@
 ### Hey, I'm Adriane 👋
 
-Product and Software Engineer with a Computer Engineering background, specialized in building scalable web and mobile ecosystems with a focus on user-centric design and technical efficiency. I am an expert in standardizing product handoffs, developing modular software architectures, and implementing AI-assisted features to solve complex business problems.
+**Software Engineer (Design-to-Code)** — I build design-to-code systems and frontends that help product teams ship faster. I bridge the gap between design files and clean React/TypeScript codebases, eliminating manual handoffs and improving shipping times.
 
 ---
 
 ### About Me
 
 * I lead end-to-end technical development for consumer-facing platforms and build core software infrastructure prioritizing high-performance scalability.
-* I develop scalable applications using React, Next.js, TypeScript, Firebase, and Cloudflare.
-* I spearhead UI/UX implementation from high-fidelity wireframes to functional frontends, ensuring seamless user workflows.
-* I implement AI-powered web and mobile applications utilizing Cloudflare AI to optimize business processes.
-* I have expertise in product strategy, digital transformation, feature prioritization, and the R.E.D. Marketing Framework.
+* I build scalable applications using React, Next.js, TypeScript, Firebase, and Cloudflare.
+* I translate high-fidelity wireframes into functional frontends, ensuring seamless user workflows.
+* I implement AI-powered features using Google Gemini and serverless pipelines to optimize business processes.
+* I specialize in product strategy, design-to-engineering alignment, and performance audits.
 
 ---
 
 ### 🔧 Tech Stack
 
-**Languages**
+**Frontend & Layouts**
 ```ts
-TypeScript • JavaScript • Python
+React 19 • Next.js 16 (App Router) • TypeScript 5 • Tailwind CSS 4 • Vite 8
 ```
 
-**Frontend & Mobile**
+**Design System Automation**
 ```ts
-React • Next.js • Tailwind CSS • shadcn/ui
+Token Extraction Pipelines • Asset Export Automation • Tailwind Theme Configuration
+Component Handoff Workflows • Figma Plugin API
 ```
 
 **Backend & Cloud**
 ```ts
-Node.js • Express • Firebase (Firestore, Auth, RTDB, Storage, Functions) • Cloudflare Workers
+Firebase (Auth, Firestore, Storage, Functions) • FastAPI • Cloudflare Workers
+Google Cloud Tasks • Pinecone Serverless • Lemon Squeezy
 ```
 
-**Data, AI & Design**
+**AI & Data**
 ```ts
-Cloudflare AI APIs • Python Data Stack (NumPy, Pandas)
-Figma • Adobe Creative Suite • UI/UX Prototyping
+Google Gemini (GenAI SDK) • Gemini Embeddings • Python Data Stack
 ```
 
 **Tooling**
 ```ts
-Figma Plugin API • Git/GitHub • Vercel • Expo Router
+Git/GitHub • Vercel • Render • Figma • Zustand • Radix UI
 ```
 
 ---
 
-### Featured Projects & Experience
+### Featured Projects
 
-* **OrdLabs:** Product & Software Engineer building real-time event management and meal-kit ordering systems.
-* **BrandSheet:** Engineered a brand asset management platform with Next.js and Firebase that automates transitions from Figma designs to live client URLs via a custom Figma Plugin.
-* **Nyxon Platform:** Architected a commission-based marketplace to connect vetted technical teams with project leads.
-* **Internum AI:** Developed a scalable mock interview platform featuring real-time AI questioning and performance summarization.
-* **OpenChat:** Built a direct marketplace chat directory utilizing a "Conversation Credit" system to connect high-intent users.
+* **BrandSheet** — [brandsheet.nyxon.dev](https://brandsheet.nyxon.dev) — A web platform that translates designer assets into ready-to-use developer CSS tokens, replacing manual exports and static PDF guidelines. Built with React 19, Vite 8, Firebase, and Tailwind CSS 4. Features a custom Figma plugin for one-click brand token extraction.
+
+* **Clio** — [clio.nyxon.dev](https://clio.nyxon.dev) — An AI accountability companion for builders with long-term vector memory, goal tracking, and proactive engagement. Remembers context across sessions and adapts its understanding of the user over time. Built with Next.js 16, FastAPI, Google Gemini, and Pinecone Serverless.
+
+### Experience
+
+* **OrdLabs** — Product & Software Engineer (2023–Present) — Building real-time event management and ordering systems. Reduced shipping times by 30% through design-to-code automation and Tailwind-based token systems.
+
+* **Freelance** — Full Stack Developer (2021–2023) — Replaced offline spreadsheets with custom React + Firebase applications. Integrated Gemini/OpenAI for document automation and established CI/CD pipelines on Render.
 
 ---
 
@@ -66,6 +71,6 @@ Figma Plugin API • Git/GitHub • Vercel • Expo Router
 
 📍 Based in Cagayan de Oro City, PH
 
-[Portfolio](https://nyxon.dev) • 
-[GitHub](https://github.com/MixnUP) • 
+[Portfolio](https://nyxon.dev) •
+[GitHub](https://github.com/MixnUP) •
 [Email](mailto:adriane.loquinte@gmail.com)
