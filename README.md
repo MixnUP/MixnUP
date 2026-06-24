@@ -60,6 +60,6 @@ Built custom web applications for startup founders using React and Firebase, rep
 
 📍 Cagayan de Oro City, PH
 
-[Portfolio](https://nyxon.dev) •
+[Portfolio](https://portfolio.nyxon.dev) •
 [GitHub](https://github.com/MixnUP) •
 [Email](mailto:adriane.loquinte@gmail.com)
