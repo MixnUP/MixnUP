@@ -1,16 +1,15 @@
 ### Hey, I'm Adriane 👋
 
-Software Engineer focused on frontend architecture, design-to-code systems, and cloud-integrated applications. I build products that streamline how design teams hand off assets to developers and how end users interact with brand content.
+Software Engineer building web applications and developer tools. I work across the stack with React, TypeScript, Firebase, GCP, and Cloudflare — from frontend architecture and design tool integrations to AI-powered backend services.
 
 ---
 
 ### About Me
 
-* Lead end-to-end frontend development for SaaS platforms, from design handoff to production deployment.
-* Build web applications with React, TypeScript, Firebase, and Cloudflare.
-* Translate wireframes and design systems into functional, responsive frontends.
-* Integrate AI features (LLMs, vector search) into products to handle summarization, memory, and scheduling.
-* Focus on clean architecture, maintainable code, and reducing friction between design and engineering.
+* Build and maintain web applications with React, TypeScript, Firebase, GCP, and Cloudflare.
+* Develop tools that connect design tools (Figma) to production code through plugins and automated pipelines.
+* Integrate LLMs and vector databases into products for features like conversational memory, summarization, and scheduling.
+* Work on frontend architecture, design handoff workflows, and cloud-deployed backend services.
 
 ---
 
@@ -19,7 +18,8 @@ Software Engineer focused on frontend architecture, design-to-code systems, and 
 ```
 Frontend:     React 19, Next.js 16, TypeScript 5, Tailwind CSS 4, Vite 8
 Backend:      Firebase (Auth, Firestore, Storage, Functions), FastAPI, Cloudflare Workers
-AI & Data:    Google Gemini, Pinecone Vector DB, Google Cloud Tasks
+AI & Data:    Google Gemini, Pinecone Vector DB
+Cloud:        GCP (Cloud Tasks, Cloud Run), Firebase, Cloudflare Workers
 Payments:     Lemon Squeezy
 Tooling:      Git, Vercel, Render, Figma Plugin API, Zustand, Radix UI
 ```
@@ -41,10 +41,10 @@ Built with Next.js 16, FastAPI, Google Gemini, Pinecone, and Firebase.
 ### Experience
 
 **OrdLabs** — Product & Software Engineer (2023–Present)
-Developed frontend features and infrastructure for a real-time event management and meal-kit ordering platform. Built automated workflows to convert design assets into React code, reducing manual handoff work between designers and developers. Standardized design tokens across teams with a shared Tailwind configuration.
+Developed frontend features and infrastructure for a real-time event management and meal-kit ordering platform. Built a Figma integration that converts design assets into React components and CSS, reducing manual handoffs between design and engineering. Created a shared design token system so both teams use consistent colors, typography, and spacing.
 
 **Freelance** — Full Stack Developer (2021–2023)
-Built custom web applications for startup founders using React and Firebase, replacing manual spreadsheets with real-time data management. Integrated LLM-based document processing to reduce manual data entry. Set up CI/CD pipelines for automated testing and deployment on Render.
+Built custom web applications for startup founders using React and Firebase, replacing spreadsheets with real-time data management. Integrated LLMs to automate document processing and reduce manual data entry. Set up CI/CD pipelines for automated testing and deployment.
 
 ---
 
